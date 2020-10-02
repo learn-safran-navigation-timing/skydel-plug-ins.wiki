@@ -1,5 +1,3 @@
-# Skydel Plugin
-
 # Development Environment
 
 ## Ubuntu 18.04
@@ -69,16 +67,22 @@ Download latest installer : https://gitforwindows.org/.
 To get the repository for the first time :
 
 ```
-git clone --recurse-submodules https://github.com/SkydelSolutions/skydel_plugin
+git clone https://github.com/learn-orolia/skydel-plug-ins
 ```
 
 To update the repository :
 
 ```
-git pull --recurse-submodules
+git pull
 ```
 
-# Plugin Compilation
+To get a specific version :
+
+```
+git checkout VERSION
+```
+
+# Plug-In Compilation
 
 1. Open _skydel_plugin.pro_ project file with Qt Creator.
 2. In the **Configure Project** select corresponding kit and click **Configure Project**.
@@ -86,8 +90,8 @@ git pull --recurse-submodules
 4. To build right click on the root folder and select **Rebuild**.
 5. Build result can be found in the root folder under _bin_.
 
-# Using Plugin in Skydel
+# Using a Plug-In in Skydel
 
-1. Move the compiled plugin to _Plugins_ folder located in Skydel Data Folder.
-    > **NOTE** : Compiled plugin is a shared library( _.dll_ or _.so_),
-2. Launch Skydel and add plugins via _Settings / Plugins / Add Plugin..._.
+1. Move the compiled plugin to _Plug-ins_ folder located in Skydel Data Folder.
+    > **NOTE** : Compiled plug-in is a shared library( _.dll_ or _.so_),
+2. Launch Skydel and add plug-ins via _Settings / Plug-ins / Add Plug-in..._.
